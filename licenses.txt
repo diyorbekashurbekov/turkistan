@@ -41,6 +41,14 @@
 - `assets/lite/` бумасы `assets/` ішіндегі сол файлдардың кішірейтілген көшірмесі, лицензиялары бірдей. Текстура өзгерсе, `python tools/build_lite.py` қайта іске қосылады.
 - Компьютерде телефон көрінісін қарау: мекенжайдың соңына `?phone` қосу.
 
+## Радио әуендері (2026-12-22)
+Авторы Kevin MacLeod (incompetech.com). Лицензия: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+"Vadodora Chill Mix", "Desert City", "Quasi Motion", "Ibn Al-Noor", "Jalandhar", "Lotus", "World Vice", "Cattails". Өзгеріс: дыбыс деңгейі теңестірілді, 3,5 минутқа дейін қысқартылды, 80 кбит/с MP3.
+Бұлар қазақ әндері емес. Ашық лицензиялы қазақ әндерінің жинағы табылмады.
+
+## Телефондағы ашылу экраны
+`assets/ui/splash.jpg` ойынның өзінен түсірілген кесене көрінісі (түсі өңделген), анықтамалық фото емес. `logo.png` осы ойынға жасалды.
+
 
 ===== assets/people/LICENSE-Rocketbox.md =====
 MIT License
