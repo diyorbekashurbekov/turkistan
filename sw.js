@@ -1,5 +1,5 @@
 // Ойын файлдарын телефон жадынан береді, сондықтан интернет керек емес
-const SHELL = 'shell-f7aaf1ac65', FILES = ['./', 'index.html', 'boot.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'licenses.txt', 'assets/ui/splash.jpg', 'assets/ui/logo.png'];
+const SHELL = 'shell-9aa06c3ac2', FILES = ['./', 'index.html', 'boot.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'licenses.txt', 'assets/ui/splash.jpg', 'assets/ui/logo.png'];
 addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => skipWaiting())); });
 addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('shell-') && n !== SHELL).map(n => caches.delete(n)))).then(() => clients.claim())); });
 // қала бөліктері: пакет ішінен қажет файл ғана кесіп алынады
